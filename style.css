@@ -1,0 +1,707 @@
+/* ===== Загальні стилі ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Arial", sans-serif;
+    background-color: #d8d7f3;
+    color: #000;
+    line-height: 1.5;
+}
+
+/* ===== Шапка ===== */
+.header {
+    background-color: #0074c2;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    position: relative;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.nav a:hover,
+.nav a.active-link {
+    text-decoration: underline;
+}
+
+.menu-btn {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+.phone {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-orange {
+    background-color: #f28c13;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-orange:hover {
+    background-color: #db7a0f;
+}
+
+/* ===== Головний блок (index) ===== */
+.hero {
+    background-image: url("main.png");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: white;
+    height: 500px;
+    display: flex;
+    align-items: center;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 600px;
+    margin-left: 60px;
+}
+
+.hero-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-main,
+.btn-secondary {
+    display: inline-block;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn-main {
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-main:hover {
+    background-color: #0055aa;
+}
+
+.btn-secondary {
+    background-color: #f2f2f2;
+    border: 1px solid #ccc;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background-color: #e0e0e0;
+}
+
+/* ===== Послуги ===== */
+.services {
+    padding: 60px 100px;
+    background-color: #d8d7f3;
+}
+
+.services-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.services-text h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.service-item {
+    margin-bottom: 15px;
+}
+
+.service-item h3 {
+    font-size: 20px;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.service-buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.services-image img {
+    width: 400px;
+    border-radius: 30px;
+}
+
+/* ===== НАШІ РОБОТИ ===== */
+.works {
+    background-color: #d8d7f3;
+    padding: 50px 100px;
+    text-align: center;
+}
+
+.works h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.works-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.work-item {
+    width: 48%;
+    background-color: #f9f9ff;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.work-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.work-item h3 {
+    font-size: 20px;
+    color: #111;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.work-item p {
+    font-size: 16px;
+    color: #333;
+    text-align: left;
+    line-height: 1.4;
+}
+
+/* ===== ЦІНИ ===== */
+.pricing {
+    padding: 50px 100px;
+    background-color: #e7e6ff;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #000;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.price-card {
+    width: 30%;
+    min-width: 260px;
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 20px 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.price-card .price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0066cc;
+    margin-bottom: 12px;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+.price-card li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* ефект при наведенні */
+.price-card:hover {
+    background-color: #0066cc;
+    color: #fff;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.price-card:hover .price {
+    color: #ffeb3b;
+}
+
+.price-card:hover .btn-main {
+    background-color: #ffffff;
+    color: #0066cc;
+}
+
+/* ===== Контактна сторінка: фон-відео + форма ===== */
+.contact-page {
+    background-color: #000;
+}
+
+.contact-hero {
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* відео як фон */
+.contact-hero .hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+.contact-wrapper {
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.contact-hero h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* затемнення */
+.contact-hero .overlay {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* форма */
+.contact-form {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 20px 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-form fieldset {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 15px 20px;
+}
+
+.contact-form legend {
+    padding: 0 10px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label,
+.form-label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form input[type="date"],
+.contact-form textarea {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.form-group input[type="radio"],
+.form-group input[type="checkbox"] {
+    margin-right: 6px;
+}
+
+/* кнопка submit */
+.btn-submit {
+    margin-top: 10px;
+    background-color: #0066cc;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-submit:hover {
+    background-color: #0050a5;
+}
+
+/* ===== Футер ===== */
+.footer {
+    background-color: #0074c2;
+    color: white;
+    padding: 30px 60px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer h3,
+.footer h4 {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Адаптація під мобільні ===== */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+    }
+
+    .header {
+        flex-wrap: wrap;
+        padding: 10px 20px;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        background-color: #0074c2;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        text-align: center;
+        z-index: 5;
+        transition: all 0.3s ease;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        padding: 12px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+        font-weight: bold;
+    }
+
+    .menu-btn {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        color: white;
+    }
+
+    .phone {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        text-align: center;
+        padding: 60px 20px;
+    }
+
+    .hero-content {
+        margin: 0 auto;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services {
+        padding: 30px 20px;
+    }
+
+    .services-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .services-image img {
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .works {
+        padding: 30px 20px;
+    }
+
+    .works-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .work-item {
+        width: 100%;
+    }
+
+    .work-item img {
+        height: 250px;
+    }
+
+    .pricing {
+        padding: 30px 20px;
+    }
+
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .price-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .contact-hero {
+        min-height: auto;
+        padding: 40px 20px;
+    }
+
+    .footer {
+        padding: 20px;
+        text-align: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer-center ul {
+        list-style-type: none;
+        padding: 0;
+    }
+
+    .contact-form {
+        padding: 15px;
+    }
+}
+
+/* дуже маленькі екрани: можна сховати відео і показати фон-картинку */
+@media (max-width: 480px) {
+    .contact-hero .hero-video {
+        display: none;
+    }
+
+    .contact-hero {
+        background: url("hero-mobile.jpg") no-repeat center/cover;
+    }
+}
+
+/* ===== ВІДЕОФОН ДЛЯ СТОРІНКИ КОНТАКТИ ===== */
+.contact-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 120px;
+    /* відступ під шапку */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+}
+
+/* саме відео */
+.contact-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: -2;
+}
+
+/* темне затемнення */
+.contact-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+/* Контент */
+.contact-content {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+    text-align: center;
+    z-index: 5;
+}
+
+/* Заголовок */
+.contact-content h2 {
+    color: #fff;
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Форма */
+.contact-form-container {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== ВІДЕОФОН ДЛЯ CONTACT.HTML ===== */
+
+.contact-video-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+}
+
+.contact-bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: translate(-50%, -50%);
+    z-index: -2;
+}
+
+.contact-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: -1;
+}
+
+.contact-content {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+    padding: 20px;
+    z-index: 10;
+}
+
+.contact-content h2 {
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.contact-form-container {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}

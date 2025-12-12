@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoHolod — Замовити діагностику</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="contact-page">
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="logo">
+            <img src="logo.png" alt="AutoHolod Logo" class="logo-img">
+            <h1>AutoHolod</h1>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html#services">Послуги</a>
+            <a href="index.html#works">Наші роботи</a>
+            <a href="index.html#pricing">Ціни</a>
+            <a href="contact.html" class="active-link">Контакти</a>
+        </nav>
+
+        <div class="menu-btn" id="menu-btn">☰</div>
+
+        <div class="phone">
+            <span>📞</span> +380-67-670-63-69
+        </div>
+    </header>
+
+    <!-- ===== ВІДЕО-ФОН + ФОРМА ===== -->
+    <section class="contact-video-section">
+
+        <!-- локальне відео -->
+        <video class="contact-bg-video" autoplay muted loop playsinline>
+            <source src="media/autoholod-bg.mp4" type="video/mp4">
+            Ваш браузер не підтримує відео.
+        </video>
+
+        <!-- затемнення -->
+        <div class="contact-bg-overlay"></div>
+
+        <!-- Контент по центру -->
+        <div class="contact-content">
+            <h2>Замовити діагностику</h2>
+
+            <div class="contact-form-container">
+                <form class="contact-form" action="#" method="post">
+                    <fieldset>
+                        <legend>Форма зворотного зв’язку</legend>
+
+                        <div class="form-group">
+                            <label for="name">Ім'я</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+38 (0__) ___-__-__">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="date">Бажана дата візиту</label>
+                            <input type="date" id="date" name="date">
+                        </div>
+
+                        <div class="form-group">
+                            <span class="form-label">Що потрібно відремонтувати?</span>
+                            <label><input type="radio" name="type" value="fridge" checked> Холодильник</label>
+                            <label><input type="radio" name="type" value="ac"> Автокондиціонер</label>
+                            <label><input type="radio" name="type" value="radiator"> Радіатор авто</label>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Опис проблеми</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Коротко опишіть несправність..."></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>
+                                <input type="checkbox" name="urgent" value="yes">
+                                Потрібний терміновий виїзд майстра
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Надіслати заявку</button>
+                    </fieldset>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h3>AutoHolod</h3>
+                <p>Ремонт холодильного обладнання та автокондиціонерів.</p>
+                <p>📞 +38 (067) 000-00-00<br>✉️ info@autoholod.ua</p>
+            </div>
+
+            <div class="footer-center">
+                <h4>Посилання</h4>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="index.html#works">Наші роботи</a></li>
+                    <li><a href="index.html#services">Послуги</a></li>
+                    <li><a href="index.html#pricing">Ціни</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-right">
+                <h4>Графік роботи</h4>
+                <p>Пн–Сб: 08:00–20:00<br>Нд: за домовленістю</p>
+                <p>📍 м. Львів, вул. Зелена</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== Бургер меню ===== -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const nav = document.querySelector('.nav');
+
+        menuBtn.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+    </script>
+
+</body>
+
+</html>
